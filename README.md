@@ -2,6 +2,15 @@
 
 An AI-assisted beginner Excel project illustrating analysis of a fictional company's financial performance over three financial years. All inputs are synthetic, not reported results of a real company.
 
+## Generate the Excel workbook
+
+```sh
+python -m pip install -r requirements.txt
+python generate_workbook.py
+```
+
+This produces `Financial_Statement_Analysis.xlsx` locally. The workbook generator reproduces the sample data, formulas and charts.
+
 ## How to use
 Open `Financial_Statement_Analysis.xlsx` in Excel. Edit the blue input cells on the Financials sheet. The Dashboard sheet shows revenue, operating profit and net profit trends.
 
@@ -16,5 +25,5 @@ Open `Financial_Statement_Analysis.xlsx` in Excel. Edit the blue input cells on 
 
 The illustrative FY2026 figures show revenue of INR 132 crore, net profit of INR 23 crore and a net margin of 17.4%. These are practice figures, not investment advice.
 
-## Preview
-![Dashboard](dashboard.svg)
+## Data note
+The workbook is an educational example with synthetic data.
